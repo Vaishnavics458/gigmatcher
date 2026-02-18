@@ -1,12 +1,9 @@
-﻿{
+{
   "recommendations": [
     "dbaeumer.vscode-eslint",
     "esbenp.prettier-vscode",
     "dsznajder.es7-react-js-snippets",
-    "formulahendry.auto-rename-tag",
-    "christian-kohler.path-intellisense",
-    "eamodio.gitlens",
-    "rangav.vscode-thunder-client",
-    "supermaven.supermaven"
+    "supabase.supabase-vscode",
+    "bradlc.vscode-tailwindcss"
   ]
 }
